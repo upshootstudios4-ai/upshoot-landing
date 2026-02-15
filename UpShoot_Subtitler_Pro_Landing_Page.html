@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>UpShoot Subtitler Pro</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://js.stripe.com/v3/"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; margin: 0; background: #0f172a; color: #f1f5f9; }
+        header { text-align: center; padding: 80px 20px; background: linear-gradient(135deg,#0f172a,#1e293b); }
+        h1 { font-size: 48px; margin-bottom: 10px; }
+        p { color: #94a3b8; }
+        .btn { display: inline-block; padding: 15px 30px; margin: 10px; background: #2563eb; color: #fff; text-decoration: none; border-radius: 8px; font-weight: 600; }
+        .btn:hover { background: #1d4ed8; }
+        section { padding: 60px 20px; max-width: 1100px; margin: auto; }
+        .features { display: grid; grid-template-columns: repeat(auto-fit,minmax(250px,1fr)); gap: 25px; }
+        .box { background: #1e293b; padding: 25px; border-radius: 12px; }
+        .pricing { display: flex; gap: 30px; justify-content: center; flex-wrap: wrap; }
+        .card { background: #1e293b; padding: 40px; border-radius: 12px; width: 300px; text-align: center; }
+        footer { text-align: center; padding: 40px; background: #020617; color: #64748b; }
+        img { max-width: 600px; width: 100%; border-radius: 12px; margin-top: 30px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>UpShoot Subtitler Pro</h1>
+    <p>AI Transcription & Subtitle Generation — Fully Offline. One-Time Payment.</p>
+    <img src="product.png" alt="UpShoot 3D Product Image">
+    <div>
+        <a href="#pricing" class="btn">Buy Now</a>
+    </div>
+</header>
+
+<section>
+    <h2 style="text-align:center;">Key Features</h2>
+    <div class="features">
+        <div class="box"><h3>AI-Powered Transcription</h3><p>Fast, accurate offline speech-to-text.</p></div>
+        <div class="box"><h3>Offline Translation</h3><p>Translate subtitles without internet access.</p></div>
+        <div class="box"><h3>100% Privacy</h3><p>No cloud uploads. Your data stays local.</p></div>
+        <div class="box"><h3>Multiple Export Formats</h3><p>SRT, TXT, MP4 and more.</p></div>
+        <div class="box"><h3>One-Time Payment</h3><p>No subscriptions. Lifetime ownership.</p></div>
+    </div>
+</section>
+
+<section id="pricing">
+    <h2 style="text-align:center;">Pricing</h2>
+    <div class="pricing">
+
+        <div class="card">
+            <h3>Creator Edition</h3>
+            <p><strong>$29</strong></p>
+            <!-- Replace with your Gumroad product link -->
+            <a href="https://gumroad.com/l/your-product-link" class="btn">Buy via Gumroad</a>
+        </div>
+
+        <div class="card">
+            <h3>Pro Edition</h3>
+            <p><strong>$49</strong></p>
+            <!-- Stripe Checkout Button Placeholder -->
+            <button class="btn" onclick="alert('Connect Stripe Checkout here')">Buy via Stripe</button>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>UpShoot Software Inc — A Subsidiary of UpShoot Studios</p>
+    <p>© 2026 All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
